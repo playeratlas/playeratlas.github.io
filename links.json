@@ -1,0 +1,35 @@
+{
+  "titel": "Player Atlas",
+  "tagline": "EVERY CAREER, MAPPED.",
+  "intro": "One athlete per video: every transfer on the map, the money behind it and the story in between.",
+  "url": "https://playeratlas.github.io/",
+  "links": [
+    {
+      "type": "youtube",
+      "hoofd": true,
+      "titel": "Subscribe on YouTube",
+      "sub": "Full career maps + Shorts · @PlayerAtlas",
+      "href": "https://www.youtube.com/@PlayerAtlas?sub_confirmation=1"
+    },
+    {
+      "type": "video",
+      "titel": "Latest videos",
+      "sub": "Newest careers first",
+      "href": "https://www.youtube.com/@PlayerAtlas/videos"
+    },
+    {
+      "type": "instagram",
+      "titel": "Instagram",
+      "sub": "Reels · @theplayeratlas",
+      "href": "https://www.instagram.com/theplayeratlas/"
+    },
+    {
+      "type": "tiktok",
+      "titel": "TikTok",
+      "sub": "Shorts · @playeratlas",
+      "href": "https://www.tiktok.com/@playeratlas"
+    }
+  ],
+  "eigenaar": "playeratlas",
+  "repo": "playeratlas.github.io"
+}
