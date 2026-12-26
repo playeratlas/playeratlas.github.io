@@ -14,7 +14,6 @@ const knoppen = c.links.filter(l => !l.uit).map(l => `  <a class="btn${l.hoofd ?
     ${ICON[l.type] || ICON.link}
     <span><b>${esc(l.titel)}</b><small>${esc(l.sub || '')}</small></span><span class="arr">→</span>
   </a>`).join('\n');
-const [w1, ...rest] = c.titel.split(' ');
 const host = c.url.replace(/^https?:\/\//, '').replace(/\/$/, '').toUpperCase();
 const html = `<!doctype html>
 <html lang="en">
@@ -27,41 +26,29 @@ const html = `<!doctype html>
 <meta property="og:description" content="${esc(c.intro)}">
 <meta property="og:image" content="${esc(c.url)}logo.png">
 <meta property="og:url" content="${esc(c.url)}">
-<meta name="theme-color" content="#071118">
+<meta name="theme-color" content="#F1E6CF">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Inter:wght@400;600&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--volt:#3DF5C0;--ink:#071118;--paper:#F1EADB;--card:#0E1C26;--line:#1F3341;--mute:#8FA3AE;--pin:#FF3B30}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,system-ui,sans-serif}
-body{min-height:100vh;display:flex;justify-content:center;padding:48px 20px 40px;background:radial-gradient(600px 300px at 50% -80px,rgba(61,245,192,.14),transparent 70%),var(--ink)}
-main{width:100%;max-width:460px;text-align:center}
-.logo{width:96px;height:96px;border-radius:50%;display:block;margin:0 auto 18px;box-shadow:0 0 0 3px var(--ink),0 0 0 5px var(--volt)}
-h1{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:52px;line-height:.95;margin:0;text-transform:uppercase;letter-spacing:.5px}
-h1 span{color:var(--volt)}
-.tag::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pin);margin-right:10px;vertical-align:1px}
-.tag{font-family:"DM Mono",monospace;font-size:13px;letter-spacing:3px;color:var(--volt);margin:12px 0 6px}
-.sub{color:var(--mute);font-size:15px;line-height:1.5;margin:0 0 28px}
-a.btn{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--paper);text-decoration:none;text-align:left;transition:transform .12s,border-color .12s}
-a.btn:hover,a.btn:focus-visible{border-color:var(--volt);transform:translateY(-2px);outline:none}
-a.btn.main{background:var(--volt);color:var(--ink);border-color:var(--volt)}
-a.btn.main small{color:#0b3a2d}
-a.btn svg{flex:0 0 26px;width:26px;height:26px}
-a.btn b{display:block;font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:21px;letter-spacing:.3px;line-height:1.1}
-a.btn small{display:block;color:var(--mute);font-size:13px;margin-top:3px}
-a.btn .arr{margin-left:auto;font-family:"DM Mono",monospace;opacity:.7}
-footer{margin-top:28px;color:#4d6370;font-size:12px;font-family:"DM Mono",monospace;letter-spacing:1px}
+*{box-sizing:border-box}html,body{margin:0;background:#F1E6CF;color:#17452F;font-family:"DM Sans",system-ui,sans-serif}
+body{min-height:100vh;display:flex;justify-content:center;padding:44px 20px 40px}main{width:100%;max-width:460px;text-align:center}
+.logo{width:120px;height:120px;border-radius:50%;display:block;margin:0 auto 22px;border:4px solid #17452F}h1{margin:0}h1 img{width:min(360px,92%);height:auto}
+.tag{font-family:"Alfa Slab One",serif;font-size:21px;color:#B93522;margin:16px 0 8px}.sub{color:#3F5D4C;font-size:16px;line-height:1.5;margin:0 0 28px}
+a.btn{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:16px 18px;border:2px solid #17452F;border-radius:14px;background:#FBF4E4;color:#17452F;text-decoration:none;text-align:left}
+a.btn:hover,a.btn:focus-visible{border-color:#B93522;outline:none}a.btn.main{background:#B93522;border-color:#B93522;color:#FFF8E8}a.btn.main small{color:#FFF8E8}
+a.btn svg{flex:0 0 26px;width:26px;height:26px}a.btn b{display:block;font:400 19px/1.15 "Alfa Slab One",serif}a.btn small{display:block;color:#3F5D4C;font-size:14px;margin-top:3px}a.btn .arr{margin-left:auto}
+footer{margin-top:26px;color:#3F5D4C;font-size:13px}
 </style>
 </head>
 <body>
 <main>
   <img class="logo" src="logo.png" alt="${esc(c.titel)} logo" width="96" height="96">
-  <h1>${esc(w1)}${rest.length ? ' <span>' + esc(rest.join(' ')) + '</span>' : ''}</h1>
+  <h1><img src="woordmerk.png" alt="${esc(c.titel)}"></h1>
   <p class="tag">${esc(c.tagline)}</p>
   <p class="sub">${esc(c.intro)}</p>
 ${knoppen}
-  <footer>${esc(host)}</footer>
+  <footer>${esc(c.titel)}</footer>
 </main>
 </body>
 </html>

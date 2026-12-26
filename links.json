@@ -1,33 +1,27 @@
 {
-  "titel": "Player Atlas",
-  "tagline": "EVERY CAREER, MAPPED.",
-  "intro": "One athlete per video: every transfer on the map, the money behind it and the story in between.",
+  "titel": "Sweataneous",
+  "tagline": "Train it. Race it. Understand it.",
+  "intro": "Sport and the body that has to do it: Hyrox, Ironman, running, heart rate and strength, explained.",
   "url": "https://playeratlas.github.io/",
   "links": [
     {
       "type": "youtube",
       "hoofd": true,
       "titel": "Subscribe on YouTube",
-      "sub": "Full career maps + Shorts · @PlayerAtlas",
-      "href": "https://www.youtube.com/@PlayerAtlas?sub_confirmation=1"
-    },
-    {
-      "type": "video",
-      "titel": "Latest videos",
-      "sub": "Newest careers first",
-      "href": "https://www.youtube.com/@PlayerAtlas/videos"
+      "sub": "Sport, explained · @sweataneous",
+      "href": "https://www.youtube.com/@sweataneous?sub_confirmation=1"
     },
     {
       "type": "instagram",
       "titel": "Instagram",
-      "sub": "Reels · @theplayeratlas",
-      "href": "https://www.instagram.com/theplayeratlas/"
+      "sub": "@sweataneous",
+      "href": "https://www.instagram.com/sweataneous/"
     },
     {
       "type": "tiktok",
       "titel": "TikTok",
-      "sub": "Shorts · @playeratlas",
-      "href": "https://www.tiktok.com/@playeratlas"
+      "sub": "@sweataneous",
+      "href": "https://www.tiktok.com/@sweataneous"
     }
   ],
   "eigenaar": "playeratlas",
